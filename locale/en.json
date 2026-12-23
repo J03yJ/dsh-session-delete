@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session delete",
+    "description": "Adds a Delete conversation action to a conversation's row menu and header menu. Confirming permanently removes its stored history and subagent conversations from this device, stops running work, and detaches it from its Workspace."
+  }
+}
