@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "description": "Permanently delete a stored DeepSeek Harness conversation from its row or header menu.",
+  "license": "GPL-3.0-only",
   "repository": {
     "type": "git",
     "url": "https://github.com/J03yJ/dsh-session-delete.git"
@@ -28,6 +29,7 @@
     "cordis.patch.yml",
     "locale/*.json",
     "README.md",
+    "LICENSE",
     "icon.svg"
   ],
   "dsh": {

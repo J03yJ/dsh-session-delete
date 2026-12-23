@@ -1,3 +1,9 @@
+/*
+ * DSH Session Delete
+ * Copyright (C) 2026 JoeyJ
+ * SPDX-License-Identifier: GPL-3.0-only
+ */
+
 /**
  * Permanent Session deletion helpers.
  *

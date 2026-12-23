@@ -49,3 +49,18 @@ Disable or remove the bundle from **Plugins**. Deleting a bundle never restores 
 - `index.js` registers `POST /api/session-delete` on the authenticated Connection Fetch channel.
 - `delete-session.js` resolves targets, archives and stops work, removes artifacts and projection checkpoints, and cleans Workspace membership.
 - `client.js` contributes the two context-menu actions and the root overlay confirmation dialog.
+
+## License
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with
+this program. If not, see <https://www.gnu.org/licenses/>.
+
+See [LICENSE](LICENSE) for the complete license text.
